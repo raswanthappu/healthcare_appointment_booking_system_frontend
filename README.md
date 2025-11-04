@@ -28,20 +28,16 @@ It provides a clean, user-friendly interface for booking doctor appointments.
 
 ---
 
----
-
 ## ⚙️ Setup & Installation
 
 ### 1️⃣ Install dependencies
 ```bash
 npm install
-````
 
 ### 2️⃣ Run the app
 
 ```bash
 npm run dev
-```
 
 App will be available at 👉 [http://localhost:3000/](http://localhost:3000/)
 
