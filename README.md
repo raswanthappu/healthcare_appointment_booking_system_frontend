@@ -55,11 +55,3 @@ App will be available at 👉 [http://localhost:3000/](http://localhost:3000/)
 
 **Raswanth A**
 *Frontend for Healthcare Booking System © 2025*
-
-```
-
----
-
-✅ Copy and paste the above into your repository as `frontend/README.md`.  
-It’s fully GitHub-ready — all markdown sections, tables, and code blocks render correctly.
-```
